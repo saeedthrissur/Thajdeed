@@ -1,0 +1,6 @@
+{
+  "name": "Mahallu Manager",
+  "description": "മഹല്ല് ഭരണത്തിന്റെ സർവ്വതിനേയും ഉൾപ്പെടുത്തിയ സമ്പൂർണ മഹല്ല് സോഫ്റ്റ്വെയർ (Complete Mahalla Administration and Survey System in Malayalam/English)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
